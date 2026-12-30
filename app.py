@@ -180,7 +180,7 @@ def clean_data():
 
 
 @app.route("/")
-def dashboard():
+def index():
 
     df, profile = clean_data()
 
@@ -284,7 +284,7 @@ def dashboard():
     )
 
     # ==================================
-    # DASHBOARD RECORDS
+    # INDEX RECORDS
     # ==================================
 
     records = df[
@@ -352,7 +352,7 @@ def dashboard():
     }
 
     return render_template(
-        "dashboard.html",
+        "index.html",
 
         total_orders=total_orders,
         total_revenue=total_revenue,
