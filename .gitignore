@@ -1,0 +1,8 @@
+@"
+Ecommerce_raw.csv
+cleaned_ecommerce.csv
+__pycache__/
+*.pyc
+.env
+.venv/
+"@ | Set-Content .gitignore
